@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Final Surprise 🎁</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Georgia, serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #1e618d, transparent 30%),
+        radial-gradient(circle at 80% 80%, #704a35, transparent 30%),
+        #071f32;
+
+    color: white;
+
+    min-height: 100vh;
+
+}
+
+/* NAV */
+
+nav {
+
+    padding: 18px;
+
+    text-align: center;
+
+    background: rgba(0,0,0,0.3);
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 15px;
+
+    font-size: 14px;
+
+}
+
+nav a:hover {
+
+    color: #e2bd72;
+
+}
+
+
+/* MAIN */
+
+.container {
+
+    min-height: calc(100vh - 60px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+}
+
+
+/* BEFORE CLICK */
+
+#before {
+
+    animation: fade 1.5s ease;
+
+}
+
+#before h1 {
+
+    font-size: clamp(45px, 8vw, 80px);
+
+    margin-bottom: 10px;
+
+}
+
+#before p {
+
+    font-size: 20px;
+
+    color: #d9c3a4;
+
+}
+
+
+/* GIFT */
+
+.gift {
+
+    margin: 50px auto;
+
+    width: 180px;
+
+    height: 150px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    animation: float 2s infinite ease-in-out;
+
+}
+
+.gift-box {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 180px;
+
+    height: 120px;
+
+    background: #0b5079;
+
+    border-radius: 5px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+
+}
+
+.gift-box::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 75px;
+
+    height: 120px;
+
+    width: 30px;
+
+    background: #d5aa60;
+
+}
+
+.gift-lid {
+
+    position: absolute;
+
+    top: 20px;
+
+    left: -10px;
+
+    width: 200px;
+
+    height: 40px;
+
+    background: #164f70;
+
+    border-radius: 5px;
+
+}
+
+.gift-lid::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 85px;
+
+    height: 40px;
+
+    width: 30px;
+
+    background: #d5aa60;
+
+}
+
+
+/* SURPRISE */
+
+#surprise {
+
+    display: none;
+
+    max-width: 900px;
+
+    animation: reveal 2s ease;
+
+}
+
+#surprise h1 {
+
+    font-size: clamp(50px, 9vw, 100px);
+
+    color: #e2bd72;
+
+    margin: 0;
+
+}
+
+#surprise h2 {
+
+    font-size: 35px;
+
+    margin: 15px;
+
+}
+
+.message {
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    margin-top: 35px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+}
+
+.message p {
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+}
+
+
+/* PHOTO */
+
+.final-photo {
+
+    margin: 40px auto;
+
+    max-width: 600px;
+
+}
+
+.final-photo img {
+
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    border: 5px solid #d5aa60;
+
+}
+
+
+/* BIG MESSAGE */
+
+.big-love {
+
+    margin-top: 50px;
+
+    font-size: 45px;
+
+    color: #e2bd72;
+
+}
+
+
+/* ANIMATIONS */
+
+@keyframes float {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-20px);
+
+    }
+
+}
+
+@keyframes fade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes reveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+@media(max-width:600px) {
+
+    nav a {
+
+        margin: 5px;
+
+        font-size: 11px;
+
+    }
+
+    .message {
+
+        padding: 25px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<a href="index.html">HOME</a>
+
+<a href="memories.html">MEMORIES</a>
+
+<a href="letter.html">MY LETTER</a>
+
+<a href="surprise.html">SURPRISE ❤️</a>
+
+</nav>
+
+
+<div class="container">
+
+
+<!-- BEFORE CLICKING -->
+
+<div id="before">
+
+<p>ONE LAST THING...</p>
+
+<h1>There is a surprise for you 🎁</h1>
+
+<p>
+
+Mum, you have made so many people happy.
+
+Now it's your turn.
+
+</p>
+
+
+<div class="gift" onclick="openGift()">
+
+<div class="gift-lid"></div>
+
+<div class="gift-box"></div>
+
+</div>
+
+
+<p>
+
+✨ Click the gift ✨
+
+</p>
+
+</div>
+
+
+<!-- AFTER CLICKING -->
+
+<div id="surprise">
+
+<p>HAPPY BIRTHDAY</p>
+
+<h1>54 ❤️</h1>
+
+<h2>Bibian Achinanya</h2>
+
+
+<div class="message">
+
+
+<!-- PUT YOUR BEST PHOTO HERE -->
+
+<div class="final-photo">
+
+<img src="images/mum $ van.jpg"
+alt="Beautiful photograph of Mum">
+
+</div>
+
+
+<p>
+
+Mummy...
+
+</p>
+
+
+<p>
+
+If I could give you one thing today,
+it would be the ability to see yourself
+through the eyes of the people who love you.
+
+</p>
+
+
+<p>
+
+You would see how special you are.
+
+How much your presence matters.
+
+How many lives you have touched.
+
+And how incredibly loved you are.
+
+</p>
+
+
+<p>
+
+Thank you for every smile.
+
+Thank you for every lesson.
+
+Thank you for every sacrifice.
+
+Thank you for simply being My Mummy.
+
+</p>
+
+
+<div class="big-love">
+
+I LOVE YOU, MUMMY ❤️
+
+</div>
+
+
+<p>
+
+Happy 54th Birthday.
+
+May this chapter of your life be
+one of your most beautiful yet.
+
+</p>
+
+
+<p style="color:#d5aa60;">
+
+31 August 2026
+
+</p>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<script>
+
+function openGift() {
+
+    document.getElementById("before").style.display = "none";
+
+    document.getElementById("surprise").style.display = "block";
+
+    createHearts();
+
+}
+
+
+function createHearts() {
+
+    for (let i = 0; i < 30; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.innerHTML = "♥";
+
+        heart.style.position = "fixed";
+
+        heart.style.left = Math.random() * 100 + "%";
+
+        heart.style.top = "100%";
+
+        heart.style.fontSize =
+            (Math.random() * 25 + 15) + "px";
+
+        heart.style.color = "#e2bd72";
+
+        heart.style.pointerEvents = "none";
+
+        heart.style.transition =
+            "transform 4s linear, opacity 4s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+
+            heart.style.transform =
+                "translateY(-120vh) rotate(360deg)";
+
+            heart.style.opacity = "0";
+
+        }, 100);
+
+        setTimeout(function() {
+
+            heart.remove();
+
+        }, 4500);
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

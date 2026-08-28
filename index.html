@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 54th Birthday, Mum ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f5f0e8;
+    color: #3b281f;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 55, 90, 0.96);
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d7a85c;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(7, 42, 70, 0.75), rgba(55, 34, 24, 0.75)),
+        url("mum-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 100px 20px 40px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: fadeIn 2s ease;
+}
+
+.small-title {
+    letter-spacing: 5px;
+    font-size: 15px;
+    color: #e2bd72;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(50px, 9vw, 100px);
+    margin: 20px 0 5px;
+    line-height: 0.95;
+}
+
+.hero h2 {
+    font-size: clamp(25px, 4vw, 45px);
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: #d7a85c;
+    color: #132f45;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    background: white;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    padding: 90px 20px;
+    text-align: center;
+    background: #fffaf2;
+}
+
+.countdown-section h2 {
+    color: #16466a;
+    font-size: 40px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.time-box {
+    width: 130px;
+    padding: 25px 10px;
+    background: #16466a;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.time-box span {
+    display: block;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.time-box small {
+    color: #e0bc76;
+    letter-spacing: 2px;
+}
+
+/* QUOTE */
+
+.quote {
+    padding: 100px 20px;
+    text-align: center;
+    background: #4b3024;
+    color: white;
+}
+
+.quote p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 30px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.quote span {
+    display: block;
+    margin-top: 25px;
+    color: #e2bd72;
+}
+
+/* FOOTER */
+
+footer {
+    background: #082d49;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer span {
+    color: #e2bd72;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:600px) {
+
+    nav a {
+        margin: 5px;
+        font-size: 11px;
+    }
+
+    .quote p {
+        font-size: 22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="memories.html">MEMORIES</a>
+    <a href="letter.html">MY LETTER</a>
+    <a href="surprise.html">SURPRISE ❤️</a>
+</nav>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            A Very Special Celebration
+        </div>
+
+        <h1>54</h1>
+
+        <h2>Happy Birthday, Mum ❤️</h2>
+
+        <p>
+            To the woman whose love has made my world brighter,
+            warmer and more beautiful.
+        </p>
+
+        <p>
+            <strong>Bibian Achinanya</strong>
+        </p>
+
+        <a href="memories.html" class="btn">
+            Enter Your Birthday Story →
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="countdown-section">
+
+    <h2>Counting Down to Your Special Day</h2>
+
+    <p>
+        31 August 2026 — the day we celebrate an incredible woman.
+    </p>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <small>DAYS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <small>SECONDS</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="quote">
+
+    <p>
+        "Some people make the world beautiful simply by being in it."
+    </p>
+
+    <span>
+        — For Mum, with all my love
+    </span>
+
+</section>
+
+
+<footer>
+
+    Made especially for
+    <span>Bibian Achinanya</span>
+    ❤️
+
+    <br><br>
+
+    Happy 54th Birthday, Mum!
+
+</footer>
+
+
+<script>
+
+const birthday = new Date("August 31, 2026 00:00:00").getTime();
+
+const timer = setInterval(function() {
+
+    const now = new Date().getTime();
+
+    const distance = birthday - now;
+
+    if (distance <= 0) {
+
+        document.getElementById("days").innerHTML = "54";
+        document.getElementById("hours").innerHTML = "❤️";
+        document.getElementById("minutes").innerHTML = "❤️";
+        document.getElementById("seconds").innerHTML = "❤️";
+
+        clearInterval(timer);
+
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+
+}, 1000);
+
+</script>
+
+</body>
+</html>
